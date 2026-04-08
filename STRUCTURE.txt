@@ -1,0 +1,24 @@
+gym_monitor/
+├── config/
+│   ├── __init__.py
+│   ├── settings.py          ← All constants (RTSP, thresholds, paths)
+│   └── rois.json            ← Equipment ROI + exclusion zone definitions
+├── core/
+│   ├── __init__.py
+│   └── pipeline.py          ← Main loop: stream → detect → filter → draw → save
+├── detection/
+│   ├── __init__.py
+│   ├── detector.py          ← YOLO inference wrapper
+│   ├── filters.py           ← Layer1 (shape) + Layer2 (exclusion) + Layer3 (motion)
+│   └── motion.py            ← MOG2 background subtractor
+├── tracking/
+│   ├── __init__.py
+│   └── roi_tracker.py       ← Maps persons → equipment ROIs
+├── output/
+│   ├── __init__.py
+│   ├── overlay.py           ← All cv2 drawing helpers
+│   └── json_writer.py       ← Saves output/latest.json for frontend/backend
+├── utils/
+│   ├── __init__.py
+│   └── stream.py            ← RTSP open + reconnect helper
+└── main.py                  ← Entry point: python main.py

@@ -1,0 +1,70 @@
+{
+  "timestamp": "2026-04-07T17:37:44Z",
+  "fps": 4.96,
+  "summary": {
+    "total_people": 0,
+    "on_equipment": 0,
+    "wandering": 0,
+    "filtered_false_positives": 0,
+    "equipment_occupied": 0,
+    "equipment_free": 5
+  },
+  "people": [],
+  "equipment": {
+    "1": {
+      "label": "Cycle",
+      "occupied": false,
+      "count": 0,
+      "roi": {
+        "x": 583,
+        "y": 283,
+        "w": 25,
+        "h": 24
+      }
+    },
+    "2": {
+      "label": "Cycle",
+      "occupied": false,
+      "count": 0,
+      "roi": {
+        "x": 544,
+        "y": 204,
+        "w": 35,
+        "h": 27
+      }
+    },
+    "3": {
+      "label": "Jacob\u2019s Ladder",
+      "occupied": false,
+      "count": 0,
+      "roi": {
+        "x": 497,
+        "y": 163,
+        "w": 37,
+        "h": 25
+      }
+    },
+    "4": {
+      "label": "Jacob Ladder",
+      "occupied": false,
+      "count": 0,
+      "roi": {
+        "x": 471,
+        "y": 115,
+        "w": 33,
+        "h": 17
+      }
+    },
+    "5": {
+      "label": "Treadmill",
+      "occupied": false,
+      "count": 0,
+      "roi": {
+        "x": 409,
+        "y": 81,
+        "w": 44,
+        "h": 18
+      }
+    }
+  }
+}

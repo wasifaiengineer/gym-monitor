@@ -1,0 +1,50 @@
+{
+  "rois": [
+    {
+      "id": 1,
+      "label": "Cycle",
+      "x": 583,
+      "y": 283,
+      "w": 25,
+      "h": 24,
+      "frame": 0
+    },
+    {
+      "id": 2,
+      "label": "Cycle",
+      "x": 544,
+      "y": 204,
+      "w": 35,
+      "h": 27,
+      "frame": 0
+    },
+    {
+      "id": 3,
+      "label": "Jacob\u2019s Ladder",
+      "x": 497,
+      "y": 163,
+      "w": 37,
+      "h": 25,
+      "frame": 0
+    },
+    {
+      "id": 4,
+      "label": "Jacob Ladder",
+      "x": 471,
+      "y": 115,
+      "w": 33,
+      "h": 17,
+      "frame": 0
+    },
+    {
+      "id": 5,
+      "label": "Treadmill",
+      "x": 409,
+      "y": 81,
+      "w": 44,
+      "h": 18,
+      "frame": 0
+    }
+  ],
+  "exclusion_zones": []
+}
